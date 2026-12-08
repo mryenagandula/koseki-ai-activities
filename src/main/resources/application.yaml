@@ -1,0 +1,42 @@
+server:
+  port: 11101
+  
+spring:
+  banner:
+    location: classpath:/banner.txt
+  application:
+    name: koseksi-ai
+    admin:
+      enabled: false
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen3:1.7b
+          temperature: 0.2
+swagger:
+  service:
+    context.path = /
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+        
+logging:
+  level:
+    root: INFO
+    com.koseksi.myactivities.ai: DEBUG
+    org.springframework.ai: INFO
+
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html

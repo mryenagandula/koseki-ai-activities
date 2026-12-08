@@ -1,0 +1,7 @@
+com\koseksi\myactivities\ai\KoseksiAIActivitiesApplication.class
+com\koseksi\myactivities\ai\service\impl\KoseksiAIChatServiceImpl.class
+com\koseksi\myactivities\ai\config\KoseksiAiAutoConfig.class
+com\koseksi\myactivities\ai\dto\KoseksiAIChatResponse.class
+com\koseksi\myactivities\ai\dto\KoseksiAIChatRequest.class
+com\koseksi\myactivities\ai\service\KoseksiAIChatService.class
+com\koseksi\myactivities\ai\controller\KoseksiAIChatController.class
